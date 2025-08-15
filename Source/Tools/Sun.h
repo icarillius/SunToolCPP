@@ -26,14 +26,18 @@ public:
 	// Called every frame
 	virtual void Tick(float DeltaTime) override;
 	
+	// Loads in the light component for the sun object
 	UPROPERTY(EditAnywhere, Category = "Light")
 	UDirectionalLightComponent* Sun;
 	
+	// Function for the rotating object comp
 	UFUNCTION(BlueprintCallable)
 	int RotateTheSun();
 
+	// current sun position
 	float CurrentSunPosition;
 
+	// Delegate if needed...
 	UPROPERTY(EditAnywhere, Category = "Light")
 	FRotateSunDelegate rotateSunObject;
 };
